@@ -1,11 +1,6 @@
 This is a list of tasks to be done.  A place to record features, bugs and other things that need work.
 
-## To be completed:
-* Wire joystick events to menu actions
-* Determine if menu code should be run in foreground or made a service
-* Modify sensor code to work with CircuitPython (smbus change)
-* Thumb drive initialization - if present, check that has needed directory.  conditionalize on file presence check
-* Set 'id' with mac address
+## [Change Log](https://github.com/webbhm/GBE-Digital/wiki/Change-Log)
 
 ## Issues
 
