@@ -6,3 +6,4 @@ List of proposed changes
 * 3/2/2021 - Add rainbow demo
 * 3/3/2021 - Add RTC
 * 3/3/2021 - Startup script (set clock, check phase advancement, check light setting, reset current screen)
+* 3/4/2021 - Fan PWM control
