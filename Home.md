@@ -1,3 +1,5 @@
+NOTE: This project is now shut down.  GBE_D validated using a Raspberry Pi and a LED amplifier to control the LED light pannel, and the use of a small screen as an interface without wifi access.  Current plans are to have wifi access (but not a static IP) and keep the data in the cloud.  Further research and development has been moved to [GBE_T](https://github.com/webbhm/GBE_T/wiki)
+
 Welcome to the GBE-Digital wiki!
 
 ## Contents:
